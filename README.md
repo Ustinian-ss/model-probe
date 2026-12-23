@@ -31,3 +31,16 @@ python -m pytest tests/ -q    # 单元测试
 ```
 
 > 原名 `nvidia-tools`，2026-09 更名为 `model-probe`（更贴合"批量探测连通性"的定位）。
+
+## 下载（不想装 Python）
+
+到 [Releases](https://github.com/Ustinian-ss/model-probe/releases) 下载 `NvidiaModelTester.exe`，双击即可运行 `model-tester`（已内置模型清单）。需要测 key-manager 或改源码时再按上面的步骤装 Python 环境。
+
+## 说明
+
+- `key-manager/.env` 只放本机密钥，已被 `.gitignore` 忽略；仓库里只有 `.env.example`
+- 测试：`cd key-manager && python -m pytest tests/ -q`
+
+## 许可
+
+MIT，见 [LICENSE](LICENSE)。
